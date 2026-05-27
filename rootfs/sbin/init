@@ -1,0 +1,12 @@
+#!/bin/sh
+
+mount -t proc none /proc
+mount -t sysfs none /sys
+mount -t devtmpfs none /dev
+mount -t tracefs none /sys/kernel/tracing
+
+echo "====================================="
+echo "Welcome to your EROFS Debug Env"
+echo "====================================="
+
+exec /bin/sh
